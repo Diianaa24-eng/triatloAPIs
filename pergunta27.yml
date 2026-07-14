@@ -1,0 +1,15 @@
+info:
+  name: pergunta27
+  type: http
+  seq: 28
+
+http:
+  method: get
+  url: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+​
